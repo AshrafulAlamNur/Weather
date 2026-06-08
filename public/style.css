@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: 'Lato', sans-serif;
+}
+body {
+  background-color: #222;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  width: 100%;
+  padding: 40px;
+  background: linear-gradient(135deg, #00feba, #5b548a);
+  border-radius: 10px;
+}
+.search-box {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-center;
+  align-items: center;
+  gap: 10px;
+}
+.search-box .search {
+  padding: 10px 20px;
+  border-radius: 50px;
+  border: 1px solid black;
+  outline: none;
+  font-size: 16px;
+  color: black;
+  width: 100%;
+  background-color: transparent;
+  transition: 0.3s ease-in-out;
+}
+.search-box .search::placeholder {
+  color: black;
+}
+.search-box .search:focus {
+  border: 1px solid #fff;
+}
+.search-box .search:-webkit-autofill,
+.search-box .search:-webkit-autofill:hover,
+.search-box .search:-webkit-autofill:focus,
+.search-box .search:-webkit-autofill:active {
+  transition: background-color 5000s ease-in-out 0s;
+}
+.buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+.search-box .search-btn {
+  padding: 10px 20px;
+  border-radius: 50px;
+  border: 1px solid black;
+  outline: none;
+  background-color: transparent;
+  cursor: pointer;
+}
+.search-btn:active {
+  transform: scale(0.95);
+}
+.search-btn img {
+  height: 16px;
+}
+
+.location-icon {
+  padding: 10px 20px;
+  border-radius: 50px;
+  border: 1px solid black;
+  outline: none;
+  background-color: transparent;
+  cursor: pointer;
+}
+.location-icon:active {
+  transform: scale(0.95);
+}
+.location-icon img {
+  height: 16px;
+}
+
+.weather {
+  margin-top: 40px;
+  text-align: center;
+}
+.weather > img {
+  height: 150px;
+}
+.weather h1 {
+  font-size: 50px;
+  font-weight: 600;
+  color: #fff;
+}
+.weather h2 {
+  font-size: 30px;
+  font-weight: 500;
+  color: #fff;
+  margin-top: 10px;
+}
+.details {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  padding: 0 20px;
+  margin-top: 70px;
+}
+.col {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-align: left;
+  color: #fff;
+}
+.col img {
+  height: 40px;
+  margin-right: 10px;
+}
+
+.humidity,
+.wind {
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+
+.not-found {
+  text-align: center;
+  margin-top: 50px;
+  color: #fff;
+  font-size: 40px;
+}
+.not-found img {
+  height: 100px;
+  margin-bottom: 20px;
+}
+@media (max-width: 430px) {
+  .details {
+    flex-direction: column;
+    gap: 0;
+  }
+}

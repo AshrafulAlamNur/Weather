@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+  <main>
+    <div class="container">
+      <form action="/search" method="post" class="search-box">
+        <input type="text" name="country" class="search" spellcheck="false" placeholder="Enter country name" required />
+        <input type="text" name="city" class="search" spellcheck="false" placeholder="Enter city name" required />
+        <div class="buttons">
+          <button class="search-btn">
+            <img src="./images/search.png" alt="search" />
+          </button>
+          <a href="/" class="location-icon"><img src="./images/location.png" alt="location" /></a>
+        </div>
+      </form>
+      <div class="weather">
+        <img src="./images/<%= data.weather[0].icon %>.png" alt="<%= data.weather[0].description %>" />
+        <h1 class="temp">
+          <%= Math.round(data.main.temp) %>°C
+        </h1>
+        <h2 class="city">
+          <%= data.name %>
+        </h2>
+        <div class="details">
+          <div class="col">
+            <img src="./images/humidity.png" alt="humidity" />
+            <div>
+              <p class="humidity">
+                <%= data.main.humidity %>%
+              </p>
+              <p>Humidity</p>
+            </div>
+          </div>
+          <div class="col">
+            <img src="./images/wind.png" alt="wind" />
+            <div>
+              <p class="humidity">
+                <%= Math.round(data.wind.speed * 3.6) %> km/h
+              </p>
+              <p>Wind Speed</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</body>
+
+</html>
